@@ -7,7 +7,9 @@ import uuid
 mcp = FastMCP("Task Manager")
 
 # Location of our local task file
-TASK_FILE = "tasks.json"
+# TASK_FILE = "tasks.json"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+TASK_FILE = os.path.join(BASE_DIR, "tasks.json")
 
 
 def load_tasks():

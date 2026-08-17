@@ -1,3 +1,10 @@
 {
-  "tasks": []
+  "tasks": [
+    {
+      "id": "f5159f4f",
+      "title": "Class for GenAi",
+      "priority": "high",
+      "completed": false
+    }
+  ]
 }

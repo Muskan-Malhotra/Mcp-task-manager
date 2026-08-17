@@ -9,6 +9,20 @@ touch tasks.json
 
 
 open ~/Library/Application\ Support/Claude
+claude_desktop_config.json
+
+```
+{
+  "mcpServers": {
+    "task-manager": {
+      "command": "/Users/YOUR_USERNAME/mcp-task-manager/venv/bin/python",
+      "args": [
+        "/Users/YOUR_USERNAME/mcp-task-manager/server.py"
+      ]
+    }
+  }
+}
+```
 
 
 Python 3.14: is quite new, and some MCP/Pydantic dependencies may not be completely happy with it yet.
