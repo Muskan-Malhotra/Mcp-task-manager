@@ -7,3 +7,17 @@ pip install mcp
 pip show mcp
 touch tasks.json
 
+
+open ~/Library/Application\ Support/Claude
+
+
+Python 3.14: is quite new, and some MCP/Pydantic dependencies may not be completely happy with it yet.
+
+mac: 
+
+brew install python@3.12
+rm -rf venv
+/opt/homebrew/bin/python3.12 -m venv venv
+source venv/bin/activate
+pip install mcp
+pip install fastmcp
